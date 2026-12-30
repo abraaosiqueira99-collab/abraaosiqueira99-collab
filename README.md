@@ -1,16 +1,14 @@
-## Hi there 👋
+# Olá, eu sou o Abraão 👋
 
-<!--
-**abraaosiqueira99-collab/abraaosiqueira99-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Assistente de Controladoria em Manaus. Estudante de Ciências Contábeis e Ciência da Computação.
 
-Here are some ideas to get you started:
+Estou aprendendo a automatizar rotinas contábeis com Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+
+- [Análise de balancete](https://github.com/abraaosiqueira99-collab/analise-balancete): confere totais e aponta saldos invertidos.
+- [Ambiente de desenvolvimento](https://github.com/abraaosiqueira99-collab/setup-dev): base em Python para estudos contábeis.
+
+## Ferramentas
+
+Python, pandas, matplotlib, Jupyter, Git
